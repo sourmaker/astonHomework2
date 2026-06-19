@@ -15,8 +15,7 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
         ObjectMapper objectMapper = new ObjectMapper();
-        List<Student> studentList = objectMapper.readValue(FILE, new TypeReference<>() {
-        });
+        List<Student> studentList = objectMapper.readValue(FILE, new TypeReference<>() {});
 
         studentList.stream()
                 .peek(student -> System.out.println(student.getStudentName()))
