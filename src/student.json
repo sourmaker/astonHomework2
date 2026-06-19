@@ -1,0 +1,153 @@
+[
+  {
+    "studentName": "Max",
+    "bookList": [
+      {
+        "bookTitle": "AI Engineering",
+        "pages": 398,
+        "publicationYear": 2023
+      },
+      {
+        "bookTitle": "Python Crash Course",
+        "pages": 215,
+        "publicationYear": 2025
+      },
+      {
+        "bookTitle": "Fundamentals of Data Engineering",
+        "pages": 501,
+        "publicationYear": 2024
+      },
+      {
+        "bookTitle": "System Design on AWS",
+        "pages": 351,
+        "publicationYear": 2021
+      },
+      {
+        "bookTitle": "Head First Java",
+        "pages": 269,
+        "publicationYear": 2020
+      }
+    ]
+  },
+  {
+    "studentName": "John",
+    "bookList": [
+      {
+        "bookTitle": "Effective Java",
+        "pages": 340,
+        "publicationYear": 2019
+      },
+      {
+        "bookTitle": "Fundamentals of Data Engineering",
+        "pages": 501,
+        "publicationYear": 2024
+      },
+      {
+        "bookTitle": "Three Men in a boat",
+        "pages": 310,
+        "publicationYear": 1989
+      },
+      {
+        "bookTitle": "The suicide club",
+        "pages": 306,
+        "publicationYear": 2010
+      },
+      {
+        "bookTitle": "Jane air",
+        "pages": 400,
+        "publicationYear": 1967
+      }
+    ]
+  },
+  {
+    "studentName": "Mary",
+    "bookList": [
+      {
+        "bookTitle": "Python Crash Course",
+        "pages": 215,
+        "publicationYear": 2025
+      },
+      {
+        "bookTitle": "The sign of four",
+        "pages": 397,
+        "publicationYear": 1890
+      },
+      {
+        "bookTitle": "The wind in the willows",
+        "pages": 289,
+        "publicationYear": 1905
+      },
+      {
+        "bookTitle": "The lost world",
+        "pages": 406,
+        "publicationYear": 2010
+      },
+      {
+        "bookTitle": "Grokking Algorithms",
+        "pages": 410,
+        "publicationYear": 2026
+      }
+    ]
+  },
+  {
+    "studentName": "Tom",
+    "bookList": [
+      {
+        "bookTitle": "Kubernetes: Up and running",
+        "pages": 258,
+        "publicationYear": 2025
+      },
+      {
+        "bookTitle": "Three Men in a boat",
+        "pages": 310,
+        "publicationYear": 1989
+      },
+      {
+        "bookTitle": "White fang",
+        "pages": 278,
+        "publicationYear": 1965
+      },
+      {
+        "bookTitle": "The war of the worlds",
+        "pages": 605,
+        "publicationYear": 2015
+      },
+      {
+        "bookTitle": "The picture of Dorian Grey",
+        "pages": 399,
+        "publicationYear": 2010
+      }
+    ]
+  },
+  {
+    "studentName": "Kate",
+    "bookList": [
+      {
+        "bookTitle": "System Design on AWS",
+        "pages": 351,
+        "publicationYear": 2021
+      },
+      {
+        "bookTitle": "Grokking Algorithms",
+        "pages": 410,
+        "publicationYear": 2026
+      },
+      {
+        "bookTitle": "Kubernetes: Up and running",
+        "pages": 258,
+        "publicationYear": 2025
+      },
+      {
+        "bookTitle": "Clean Code Fundamentals",
+        "pages": 405,
+        "publicationYear": 2021
+      },
+      {
+        "bookTitle": "Effective Java",
+        "pages": 340,
+        "publicationYear": 2019
+      }
+    ]
+  }
+]
+
